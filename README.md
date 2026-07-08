@@ -1,2 +1,1 @@
-# hexlet-php
-for module 1: environment setup
+My first hexlet project (it's not)
