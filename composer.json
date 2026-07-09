@@ -1,0 +1,11 @@
+{
+    "name": "raccoon/hexlet-php",
+    "description": "a project for practicing git, composer, php and more",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Raccoon\\HexletPhp\\": "src/"
+        }
+    },
+    "require": {}
+}
