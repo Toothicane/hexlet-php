@@ -10,10 +10,14 @@
 	    "src/Runner.php"
 	]
     },
+    "scripts": {
+	"phpcs": "phpcs"
+    },
     "require": {
         "illuminate/collections": "^13.19"
     },
     "require-dev": {
-        "phpunit/phpunit": "^12.5"
+        "phpunit/phpunit": "^12.5",
+        "squizlabs/php_codesniffer": "^4.0"
     }
 }
