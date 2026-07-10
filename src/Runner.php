@@ -4,7 +4,7 @@ namespace Raccoon\HexletPhp\Runner;
 
 function run()
 {
-    $collection = collect$collection = collect(['taylor', 'abigail', 'ivan'])->map(function ($name) {
+    $collection = collect(['taylor', 'abigail', 'ivan'])->map(function ($name) {
         return strtoupper($name);
     });
 

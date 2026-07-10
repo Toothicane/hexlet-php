@@ -5,7 +5,10 @@
     "autoload": {
         "psr-4": {
             "Raccoon\\HexletPhp\\": "src/"
-        }
+        },
+	"files": [
+	    "src/Runner.php"
+	]
     },
     "require": {
         "illuminate/collections": "^13.19"
